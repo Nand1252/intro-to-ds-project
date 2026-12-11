@@ -1,0 +1,39 @@
+CODEBENCH: VERIFIED SETUP AND RUN INSTRUCTIONS
+
+Tested in this CodeBench project on Linux with Python 3.12.3.
+Open the Final Project Submission folder, click +, and choose Terminal.
+If the terminal opens in your home directory, run:
+  cd "$HOME/assignments/Final Project Submission"
+
+Create an isolated environment outside the submitted folder:
+  python3.12 -m venv "$HOME/.venvs/purchase-intent-final"
+  source "$HOME/.venvs/purchase-intent-final/bin/activate"
+  python -m pip install -r requirements.txt
+  python -m pip check
+
+Run the tests and verify the report's supplied results:
+  python -m unittest discover -s code -p "test_*.py"
+  python run_final.py --stage verify --output final_results
+
+Run the complete experiment from scratch:
+  python run_final.py --output my_codebench_run
+  python inspect_results.py --output my_codebench_run
+Use a new output name for a fresh run. An existing completed folder is verified and reused.
+Expected success: six tests OK, then VERIFIED with status PASS, 11 experiments and 18,997 predictions.
+The full run performs 54 validation fits and creates all six figures, models, metrics and SQLite tables.
+Data are included at data/online_shoppers_intention.csv; no API key or external dataset download is needed.
+Internet access is needed for installing dependencies. No GPU or separate database server is required.
+Reactivate the environment each time you open a new terminal.
+
+VERIFIED RESULTS AND CROSS-PLATFORM LIMITATION
+The complete CodeBench run is retained in codebench_reproduction/.
+Installation, tests, verification and inspection logs are codebench_*.log in this folder.
+The report tables use the original Mac run in final_results/.
+Both runs pass internal consistency checks. Retraining on CodeBench is not numerically identical:
+the primary random forest has AP 0.282852, precision 0.203851, recall 0.833333 and cutoff 0.13,
+versus AP 0.282401, precision 0.183503, recall 0.916667 and cutoff 0.10 in the original run.
+The same primary family and hyperparameter settings were selected. Forest results differ across
+these environments; the exact low-level cause was not isolated. The README does not promise
+bitwise-identical retraining across operating systems. Neither run was retuned using December results.
+To check the exact reported values, verify final_results and inspect its persisted predictions.
+

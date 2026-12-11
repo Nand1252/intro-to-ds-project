@@ -1,0 +1,19 @@
+CV no_pagevalues    logistic setting=0 mean AP=0.2483
+CV no_pagevalues    logistic setting=1 mean AP=0.2555
+CV no_pagevalues    forest   setting=0 mean AP=0.2924
+CV no_pagevalues    forest   setting=1 mean AP=0.2904
+CV no_pagevalues    boosting setting=0 mean AP=0.2853
+CV no_pagevalues    boosting setting=1 mean AP=0.2705
+CV with_pagevalues  logistic setting=0 mean AP=0.5868
+CV with_pagevalues  logistic setting=1 mean AP=0.5827
+CV with_pagevalues  forest   setting=0 mean AP=0.6477
+CV with_pagevalues  forest   setting=1 mean AP=0.6368
+CV with_pagevalues  boosting setting=0 mean AP=0.6749
+CV with_pagevalues  boosting setting=1 mean AP=0.6674
+CV conservative     logistic setting=0 mean AP=0.2149
+CV conservative     logistic setting=1 mean AP=0.2164
+CV conservative     forest   setting=0 mean AP=0.2621
+CV conservative     forest   setting=1 mean AP=0.2743
+CV conservative     boosting setting=0 mean AP=0.2611
+CV conservative     boosting setting=1 mean AP=0.2524
+FROZEN before December evaluation. Primary model: no_pagevalues__forest

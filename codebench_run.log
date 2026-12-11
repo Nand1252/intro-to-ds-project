@@ -1,0 +1,31 @@
+CV no_pagevalues    logistic setting=0 mean AP=0.2483
+CV no_pagevalues    logistic setting=1 mean AP=0.2555
+CV no_pagevalues    forest   setting=0 mean AP=0.2930
+CV no_pagevalues    forest   setting=1 mean AP=0.2900
+CV no_pagevalues    boosting setting=0 mean AP=0.2853
+CV no_pagevalues    boosting setting=1 mean AP=0.2705
+CV with_pagevalues  logistic setting=0 mean AP=0.5868
+CV with_pagevalues  logistic setting=1 mean AP=0.5827
+CV with_pagevalues  forest   setting=0 mean AP=0.6480
+CV with_pagevalues  forest   setting=1 mean AP=0.6354
+CV with_pagevalues  boosting setting=0 mean AP=0.6749
+CV with_pagevalues  boosting setting=1 mean AP=0.6674
+CV conservative     logistic setting=0 mean AP=0.2149
+CV conservative     logistic setting=1 mean AP=0.2164
+CV conservative     forest   setting=0 mean AP=0.2645
+CV conservative     forest   setting=1 mean AP=0.2724
+CV conservative     boosting setting=0 mean AP=0.2611
+CV conservative     boosting setting=1 mean AP=0.2524
+FROZEN before December evaluation. Primary model: no_pagevalues__forest
+December baseline                         AP=0.1251 P=0.0000 R=0.0000 F1=0.0000
+December no_pagevalues__logistic          AP=0.2588 P=0.1783 R=0.9074 F1=0.2981
+December no_pagevalues__forest            AP=0.2829 P=0.2039 R=0.8333 F1=0.3276
+December no_pagevalues__boosting          AP=0.2999 P=0.1823 R=0.9444 F1=0.3056
+December with_pagevalues__logistic        AP=0.6203 P=0.5229 R=0.7407 F1=0.6130
+December with_pagevalues__forest          AP=0.7445 P=0.5182 R=0.7917 F1=0.6264
+December with_pagevalues__boosting        AP=0.7554 P=0.4700 R=0.8333 F1=0.6010
+December conservative__logistic           AP=0.1993 P=0.1581 R=0.8843 F1=0.2683
+December conservative__forest             AP=0.2572 P=0.1743 R=0.9167 F1=0.2929
+December conservative__boosting           AP=0.2671 P=0.1701 R=0.9537 F1=0.2887
+December deduplicated__forest             AP=0.2828 P=0.1973 R=0.8889 F1=0.3230
+VERIFIED: {"status": "PASS", "experiments": 11, "prediction_rows": 18997, "checks": ["SQLite integrity and foreign keys", "source checksum", "unchanged frozen plan", "chronological folds exclude November/December", "identical-feature group separation", "all predictions are December only", "probability bounds", "all metrics recomputed from persisted predictions", "threshold/predicted-class consistency"]}

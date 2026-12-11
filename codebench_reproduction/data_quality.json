@@ -1,0 +1,20 @@
+{
+  "raw_rows": 12330,
+  "raw_columns": 18,
+  "missing_cells": 0,
+  "exact_duplicates_beyond_first": 125,
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "range_checks": "passed",
+  "months": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}

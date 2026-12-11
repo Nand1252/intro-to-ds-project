@@ -1,0 +1,12 @@
+December baseline                         AP=0.1251 P=0.0000 R=0.0000 F1=0.0000
+December no_pagevalues__logistic          AP=0.2588 P=0.1783 R=0.9074 F1=0.2981
+December no_pagevalues__forest            AP=0.2824 P=0.1835 R=0.9167 F1=0.3058
+December no_pagevalues__boosting          AP=0.2999 P=0.1823 R=0.9444 F1=0.3056
+December with_pagevalues__logistic        AP=0.6203 P=0.5229 R=0.7407 F1=0.6130
+December with_pagevalues__forest          AP=0.7434 P=0.5166 R=0.7917 F1=0.6252
+December with_pagevalues__boosting        AP=0.7554 P=0.4700 R=0.8333 F1=0.6010
+December conservative__logistic           AP=0.1993 P=0.1581 R=0.8843 F1=0.2683
+December conservative__forest             AP=0.2560 P=0.1794 R=0.8889 F1=0.2986
+December conservative__boosting           AP=0.2671 P=0.1701 R=0.9537 F1=0.2887
+December deduplicated__forest             AP=0.2847 P=0.2045 R=0.8472 F1=0.3294
+VERIFIED: {"status": "PASS", "experiments": 11, "prediction_rows": 18997, "checks": ["SQLite integrity and foreign keys", "source checksum", "unchanged frozen plan", "chronological folds exclude November/December", "identical-feature group separation", "all predictions are December only", "probability bounds", "all metrics recomputed from persisted predictions", "threshold/predicted-class consistency"]}

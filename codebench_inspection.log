@@ -1,0 +1,59 @@
+            experiment_id  threshold     ap  precision  recall     f1
+with_pagevalues__boosting       0.11 0.7554     0.4700  0.8333 0.6010
+  with_pagevalues__forest       0.17 0.7445     0.5182  0.7917 0.6264
+with_pagevalues__logistic       0.13 0.6203     0.5229  0.7407 0.6130
+  no_pagevalues__boosting       0.11 0.2999     0.1823  0.9444 0.3056
+    no_pagevalues__forest       0.13 0.2829     0.2039  0.8333 0.3276
+     deduplicated__forest       0.12 0.2828     0.1973  0.8889 0.3230
+   conservative__boosting       0.10 0.2671     0.1701  0.9537 0.2887
+  no_pagevalues__logistic       0.11 0.2588     0.1783  0.9074 0.2981
+     conservative__forest       0.11 0.2572     0.1743  0.9167 0.2929
+   conservative__logistic       0.10 0.1993     0.1581  0.8843 0.2683
+                 baseline       0.50 0.1251     0.0000  0.0000 0.0000
+sessions 12330
+splits 33166
+experiments 11
+predictions 18997
+            experiment_id  actual  predicted_class    n
+                 baseline       0                0 1511
+                 baseline       1                0  216
+   conservative__boosting       0                0  506
+   conservative__boosting       0                1 1005
+   conservative__boosting       1                0   10
+   conservative__boosting       1                1  206
+     conservative__forest       0                0  573
+     conservative__forest       0                1  938
+     conservative__forest       1                0   18
+     conservative__forest       1                1  198
+   conservative__logistic       0                0  494
+   conservative__logistic       0                1 1017
+   conservative__logistic       1                0   25
+   conservative__logistic       1                1  191
+     deduplicated__forest       0                0  730
+     deduplicated__forest       0                1  781
+     deduplicated__forest       1                0   24
+     deduplicated__forest       1                1  192
+  no_pagevalues__boosting       0                0  596
+  no_pagevalues__boosting       0                1  915
+  no_pagevalues__boosting       1                0   12
+  no_pagevalues__boosting       1                1  204
+    no_pagevalues__forest       0                0  808
+    no_pagevalues__forest       0                1  703
+    no_pagevalues__forest       1                0   36
+    no_pagevalues__forest       1                1  180
+  no_pagevalues__logistic       0                0  608
+  no_pagevalues__logistic       0                1  903
+  no_pagevalues__logistic       1                0   20
+  no_pagevalues__logistic       1                1  196
+with_pagevalues__boosting       0                0 1308
+with_pagevalues__boosting       0                1  203
+with_pagevalues__boosting       1                0   36
+with_pagevalues__boosting       1                1  180
+  with_pagevalues__forest       0                0 1352
+  with_pagevalues__forest       0                1  159
+  with_pagevalues__forest       1                0   45
+  with_pagevalues__forest       1                1  171
+with_pagevalues__logistic       0                0 1365
+with_pagevalues__logistic       0                1  146
+with_pagevalues__logistic       1                0   56
+with_pagevalues__logistic       1                1  160

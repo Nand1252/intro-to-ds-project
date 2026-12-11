@@ -1,0 +1,8 @@
+{
+  "frozen_plan_sha256": "08363c9324830eff0547a9951cbb6136e9c89f02e6f0f5e781f4ed1361b12b5f",
+  "evaluated_utc": "2026-12-10T03:51:31.638313+00:00",
+  "n_experiments": 11,
+  "prediction_rows": 18997,
+  "test": "December",
+  "selection_rule": "primary family chosen by mean rolling CV AP without PageValues; all choices frozen before final prediction"
+}

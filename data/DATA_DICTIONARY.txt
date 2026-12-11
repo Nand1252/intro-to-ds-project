@@ -1,0 +1,24 @@
+SOURCE VARIABLES (17 inputs plus Revenue)
+Administrative / Informational / ProductRelated: counts of pages visited in those categories.
+Administrative_Duration / Informational_Duration / ProductRelated_Duration: total time in each category, in seconds.
+BounceRates / ExitRates: analytics-derived page bounce/exit rates associated with the session.
+PageValues: analytics-derived page value related to transactions; pre-prediction availability is uncertain.
+SpecialDay: proximity indicator for designated special shopping days, between 0 and 1.
+Month: categorical month name; January and April are absent.
+OperatingSystems / Browser / Region / TrafficType: integer-coded categories, treated as nominal.
+VisitorType: New_Visitor, Returning_Visitor, Other.
+Weekend: boolean weekend indicator.
+Revenue: boolean target; a purchase occurred during the session.
+
+DERIVED COLUMNS (not additional data sources)
+session_id: stable 1-based row ID, not a model input.
+month_number: numeric ordering for splits only, not a model input.
+ProductSecondsPerPage: ProductRelated_Duration / ProductRelated; zero when ProductRelated is zero.
+feature_group: hash of conservative raw predictors, excluding target; used for separation checks only.
+exact_duplicate: whether a raw row repeats a previous complete raw row; used for sensitivity only.
+
+TIMING AND UNITS
+Source describes a one-year collection, but the public file has no explicit year or session timestamp.
+Month ordering is a documented assumption, not an exact session chronology. Durations may be fractional.
+The complete sessions table has 23 columns; models use only the explicit feature lists in frozen_plan.json.
+Source definitions: https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset

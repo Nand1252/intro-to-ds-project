@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Post-hoc descriptive audit; all original models and cutoffs preserved",
+  "checks": [
+    "All ten model hashes match frozen plan",
+    "All experiment-table metrics match final_scores.csv"
+  ],
+  "overlap_sensitivity": {
+    "label": "Post-hoc descriptive sensitivity; no fitting or threshold selection",
+    "excluded_rows": 64,
+    "excluded_purchases": 0,
+    "remaining_rows": 1663,
+    "remaining_purchases": 216,
+    "ap": 0.28244625301617277,
+    "precision": 0.1836734693877551,
+    "recall": 0.9166666666666666,
+    "f1": 0.30602782071097373
+  },
+  "cost_tradeoff": {
+    "definition": "Loss = C_FP*FP + C_FN*FN; comparison of fixed thresholds only",
+    "selected_fp": 881,
+    "selected_fn": 18,
+    "fixed05_fp": 22,
+    "fixed05_fn": 207,
+    "selected_better_if_cost_ratio_exceeds": 4.544973544973545
+  },
+  "probability_quality": {
+    "primary_brier": 0.100577462754318,
+    "baseline_brier": 0.1094356372399873,
+    "note": "Lower Brier score alone does not establish calibration"
+  }
+}

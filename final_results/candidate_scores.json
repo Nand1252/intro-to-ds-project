@@ -1,0 +1,164 @@
+[
+  {
+    "feature_set": "no_pagevalues",
+    "model": "logistic",
+    "setting": 0,
+    "parameters": {
+      "C": 0.1
+    },
+    "mean_cv_ap": 0.24832211661891493
+  },
+  {
+    "feature_set": "no_pagevalues",
+    "model": "logistic",
+    "setting": 1,
+    "parameters": {
+      "C": 1.0
+    },
+    "mean_cv_ap": 0.25549060019632436
+  },
+  {
+    "feature_set": "no_pagevalues",
+    "model": "forest",
+    "setting": 0,
+    "parameters": {
+      "min_samples_leaf": 3
+    },
+    "mean_cv_ap": 0.2924458737468576
+  },
+  {
+    "feature_set": "no_pagevalues",
+    "model": "forest",
+    "setting": 1,
+    "parameters": {
+      "min_samples_leaf": 10
+    },
+    "mean_cv_ap": 0.2903851289705201
+  },
+  {
+    "feature_set": "no_pagevalues",
+    "model": "boosting",
+    "setting": 0,
+    "parameters": {
+      "max_leaf_nodes": 7
+    },
+    "mean_cv_ap": 0.2852587950133492
+  },
+  {
+    "feature_set": "no_pagevalues",
+    "model": "boosting",
+    "setting": 1,
+    "parameters": {
+      "max_leaf_nodes": 15
+    },
+    "mean_cv_ap": 0.27048661678466784
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "logistic",
+    "setting": 0,
+    "parameters": {
+      "C": 0.1
+    },
+    "mean_cv_ap": 0.5867734212846208
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "logistic",
+    "setting": 1,
+    "parameters": {
+      "C": 1.0
+    },
+    "mean_cv_ap": 0.5826584717563951
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "forest",
+    "setting": 0,
+    "parameters": {
+      "min_samples_leaf": 3
+    },
+    "mean_cv_ap": 0.6476637139202758
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "forest",
+    "setting": 1,
+    "parameters": {
+      "min_samples_leaf": 10
+    },
+    "mean_cv_ap": 0.6367793930489262
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "boosting",
+    "setting": 0,
+    "parameters": {
+      "max_leaf_nodes": 7
+    },
+    "mean_cv_ap": 0.6749431337139953
+  },
+  {
+    "feature_set": "with_pagevalues",
+    "model": "boosting",
+    "setting": 1,
+    "parameters": {
+      "max_leaf_nodes": 15
+    },
+    "mean_cv_ap": 0.6674313781277851
+  },
+  {
+    "feature_set": "conservative",
+    "model": "logistic",
+    "setting": 0,
+    "parameters": {
+      "C": 0.1
+    },
+    "mean_cv_ap": 0.21490236268597762
+  },
+  {
+    "feature_set": "conservative",
+    "model": "logistic",
+    "setting": 1,
+    "parameters": {
+      "C": 1.0
+    },
+    "mean_cv_ap": 0.21636371439661342
+  },
+  {
+    "feature_set": "conservative",
+    "model": "forest",
+    "setting": 0,
+    "parameters": {
+      "min_samples_leaf": 3
+    },
+    "mean_cv_ap": 0.26212449629093176
+  },
+  {
+    "feature_set": "conservative",
+    "model": "forest",
+    "setting": 1,
+    "parameters": {
+      "min_samples_leaf": 10
+    },
+    "mean_cv_ap": 0.27426377361899734
+  },
+  {
+    "feature_set": "conservative",
+    "model": "boosting",
+    "setting": 0,
+    "parameters": {
+      "max_leaf_nodes": 7
+    },
+    "mean_cv_ap": 0.26114903721095384
+  },
+  {
+    "feature_set": "conservative",
+    "model": "boosting",
+    "setting": 1,
+    "parameters": {
+      "max_leaf_nodes": 15
+    },
+    "mean_cv_ap": 0.2523821749737148
+  }
+]

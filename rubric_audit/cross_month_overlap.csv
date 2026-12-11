@@ -1,0 +1,6 @@
+partition,reference_through_month,evaluated_rows,matching_rows_ignoring_month,matching_groups
+fold1,5,720,17,14
+fold2,7,881,8,8
+fold3,9,549,1,1
+November,10,2998,48,33
+December,11,1727,64,44

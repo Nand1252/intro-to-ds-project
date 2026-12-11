@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "environment": "Fresh isolated Python 3.12 virtual environment on macOS Apple Silicon; installed requirements.txt from scratch",
+  "test_count": 6,
+  "full_pipeline_retrained": true,
+  "validation_fits": 54,
+  "final_experiments": 11,
+  "prediction_rows": 18997,
+  "comparison_checks": [
+    "final_scores.csv matches (tolerance 1e-10 relative, 1e-12 absolute)",
+    "rolling_validation.csv matches (tolerance 1e-10 relative, 1e-12 absolute)",
+    "primary_session_predictions.csv matches (tolerance 1e-10 relative, 1e-12 absolute)",
+    "subgroup_errors.csv matches (tolerance 1e-10 relative, 1e-12 absolute)",
+    "validation_importance.csv matches (tolerance 1e-10 relative, 1e-12 absolute)",
+    "candidate_scores.json matches exactly",
+    "uncertainty.json matches exactly",
+    "threshold_comparison.json matches exactly"
+  ],
+  "scope": "Same source data, fixed settings and seeds; this checks reproduction, not an independent external evaluation. Windows and Linux were not executed."
+}
